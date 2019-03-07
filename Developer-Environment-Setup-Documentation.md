@@ -13,8 +13,11 @@ Happy Coding and thanks for your contributions.
   * Go to the extensions tab in the right
   * Search for Python extension by Microsoft, install it and enable it.
 * Install pyside2 and open-tamil packages from pip
-`pip install pyside2
-pip install open-tamil`
+```
+pip install pyside2
+
+pip install open-tamil
+```
 
 ### Folder structure
 * controllers - Contains files related to the individual widgets, actions, signals and slots.
